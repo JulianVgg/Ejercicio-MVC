@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Registro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body{font-family:system-ui;max-width:620px;margin:40px auto;padding:0 16px}
+    .err{background:#ffe8e8;border:1px solid #f00;color:#900;padding:10px;border-radius:8px;margin-bottom:12px}
+    form{display:grid;gap:10px}
+    input,button{padding:10px;border-radius:8px;border:1px solid #ccc}
+    ul{margin:0;padding-left:20px}
+    .row{display:flex;gap:10px;align-items:center;justify-content:space-between}
+    a.button{display:inline-block;padding:10px 14px;border:1px solid #999;border-radius:8px;text-decoration:none}
+  </style>
+</head>
+<body>
+  <h2>Crear cuenta</h2>
+
+  <% if (errores && errores.length) { %>
+    <div class="err">
+      <strong>Revisa los siguientes puntos:</strong>
+      <ul>
+        <% errores.forEach(e => { %><li><%= e %></li><% }) %>
+      </ul>
+    </div>
+  <% } %>
+
+  <form action="/registro" method="POST" autocomplete="off">
+    <label>Usuario</label>
+    <input type="text" name="usuario" value="<%= valores.usuario %>" required />
+
+    <label>Correo</label>
+    <input type="email" name="correo" value="<%= valores.correo %>" required />
+
+    <label>Contraseña</label>
+    <input type="password" name="clave" minlength="6" required />
+
+    <label>Confirmar contraseña</label>
+    <input type="password" name="confirmar" minlength="6" required />
+
+    <div class="row">
+      <a class="button" href="/">Volver</a>
+      <button type="submit">Registrarme</button>
+    </div>
+  </form>
+</body>
+</html>

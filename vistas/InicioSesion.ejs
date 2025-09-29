@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Iniciar sesión</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body{font-family:system-ui;max-width:520px;margin:40px auto;padding:0 16px}
+    .err{background:#ffe8e8;border:1px solid #f00;color:#900;padding:10px;border-radius:8px;margin-bottom:12px}
+    form{display:grid;gap:10px}
+    input,button{padding:10px;border-radius:8px;border:1px solid #ccc}
+    .row{display:flex;gap:10px;align-items:center;justify-content:space-between}
+    a.button{display:inline-block;padding:10px 14px;border:1px solid #999;border-radius:8px;text-decoration:none}
+  </style>
+</head>
+<body>
+  <h2>Inicio de sesión</h2>
+
+  <% if (error) { %>
+    <div class="err"><%= error %></div>
+  <% } %>
+
+  <form action="/ingresar" method="POST" autocomplete="off">
+    <label>Usuario</label>
+    <input type="text" name="usuario" required />
+
+    <label>Contraseña</label>
+    <input type="password" name="clave" required />
+
+    <div class="row">
+      <button type="submit">Ingresar</button>
+      <a class="button" href="/registro">Crear cuenta</a>
+    </div>
+  </form>
+</body>
+</html>

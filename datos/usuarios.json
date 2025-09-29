@@ -1,0 +1,22 @@
+[
+  {
+    "usuario": "julian",
+    "correo": "julian@gmail.com",
+    "claveHash": "$2b$10$H4AsFziFlElydiQDVYFsS.5G9dXCWYpNn84OXEaE8uPjIWxSZhRM."
+  },
+  {
+    "usuario": "admin",
+    "correo": "admin@gmail.com",
+    "claveHash": "$2b$10$rWH1mJT1fGuSrABACkNEI.3oAUOR77Ht3imMJU6fq2.SLmZn94Ma6"
+  },
+  {
+    "usuario": "Dani",
+    "correo": "Dedos@gmail.com",
+    "claveHash": "$2b$10$M.LVkVpRvNdUgUW7x/ifiOvTa3H7iZofRDOdvP8jSCCR8rZGD8dme"
+  },
+  {
+    "usuario": "aaa",
+    "correo": "aaa@gmail.com",
+    "claveHash": "$2b$10$IETyU90pgKw.hA8MqhxD3e9JL6Diqtjh5WANmDV6E3SW/QEZ.Z1v2"
+  }
+]
